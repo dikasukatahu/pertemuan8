@@ -1,0 +1,10 @@
+{
+    "appTitle": "Direktori Mahasiswa",
+    "detailTittle": "Detail Pengguna",
+    "email": "Email",
+    "city": "Kota",
+    "Language": "Bahasa",
+    "errorMessage": "Gagal mengambil data",
+    "retry": "Coba Lagi",
+    "noData": "Tidak ada data pengguna"
+}
